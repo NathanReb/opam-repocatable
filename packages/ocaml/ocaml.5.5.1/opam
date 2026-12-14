@@ -70,4 +70,4 @@ extra-source "gen_ocaml_config.ml" {
     "sha256=664da1ec2b19a7cfb55338ee10d9c8634cdca255d6cc46df66cd4d3e7e759969"
   ]
 }
-flags: ["relocatable"]
+flags: [relocatable]

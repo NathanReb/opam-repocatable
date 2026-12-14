@@ -126,4 +126,4 @@ same compiler version and configuration should assemble instantly." {!failure & 
 "As requested, this switch was compiled from sources 😴" {!failure & compiler-cloning:version = "disabled"}
 "Switch cloned by %{_:clone-mechanism}% from %{_:clone-source}% 💨" {!failure & _:cloned}
 ]
-flags: ["relocatable"]
+flags: [relocatable]
